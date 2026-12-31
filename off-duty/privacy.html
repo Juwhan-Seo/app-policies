@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Off Duty · Privacy policy</title>
+  <style>
+    :root { --paper:#fff; --ink:#151c29; --secondary:#526075; --accent:#075bce; --line:#e1e7ef }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#121821; --ink:#f6f9ff; --secondary:#bfccdf; --accent:#85bbff; --line:#323e50 }
+    }
+    body { margin:0; color:var(--ink); background:var(--paper);
+      font:1rem/1.58 system-ui,-apple-system,"Segoe UI",sans-serif; overflow-wrap:anywhere }
+    main { max-width:39rem; margin:auto; padding:clamp(1.5rem,5vw,4rem) clamp(1.2rem,5vw,2rem) 4rem }
+    p { margin:.7rem 0 }
+    .brand { display:flex; align-items:center; gap:.55rem; font-size:1.2rem; font-weight:800; letter-spacing:-.04em }
+    .brand::before { content:""; width:.31rem; height:1.1rem; margin-right:.43rem; border-radius:.18rem;
+      background:var(--accent); box-shadow:.5rem 0 var(--accent) }
+    h1,h2 { line-height:1.18; letter-spacing:-.035em; text-wrap:balance }
+    h1 { font-size:clamp(2rem,7vw,3.25rem); margin:1.8rem 0 0 }
+    h2 { font-size:1.34rem; margin:1.7rem 0 .65rem }
+    .date { font-size:.91rem; color:var(--secondary) }
+    .intro { font-size:1.12rem; padding:1rem 0 1.6rem; border-bottom:1px solid var(--line) }
+    .contact { padding-top:1.5rem; border-top:1px solid var(--line) }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">Off Duty</p>
+    <h1>Privacy policy</h1>
+    <p class="date">Android · Effective December 29, 2026</p>
+    <p class="intro">Off Duty uses information on your phone to help you take breaks from scrolling. You can use it without an account. The app has no internet permission, advertising SDKs or remote analytics.</p>
+
+    <h2>What Android Accessibility allows</h2>
+    <p>Android gives accessibility services broad access to screen information and device actions. You decide whether to enable Off Duty in Android settings. You can try missions without this access.</p>
+    <p>Off Duty checks which app is in front. For apps you select, it uses window and layout identifiers, element positions and scroll information to recognize feeds, estimate time on screen and check whether your phone reports new videos. It can also check whether supported apps are installed.</p>
+    <p>Your plan determines when a mission appears over another app. In <strong>Whole apps</strong> mode, the timer can include other screens in the selected apps. If you choose <strong>Stop watching</strong> or press Back during a live mission, Off Duty takes you Home and tries to close that video's floating player. It does not save messages, video titles, videos or screen captures.</p>
+
+    <h2>What stays on your phone</h2>
+    <p><strong>Settings.</strong> Off Duty keeps your setup progress, selected apps, schedule and mission preferences in private app storage. You can change your plan at any time.</p>
+    <p><strong>Session and detection.</strong> Off Duty uses temporary information such as the highest feed position reached, elapsed time and detection status. It stops using a feed position after five minutes away from that feed. It does not build a list of videos you watched.</p>
+    <p><strong>Mission inputs.</strong> Off Duty checks your taps, swipes and answers inside missions. Phone nap and Steady hand use the accelerometer while the mission is visible. Off Duty does not keep a log of touches or sensor readings.</p>
+    <p><strong>Usage report.</strong> Off Duty counts how often each mission appeared and how you responded each day. The report covers today and the previous six days. Off Duty removes older counts the next time it reads or updates the report.</p>
+
+    <h2>When you share a result</h2>
+    <p>If you tap <strong>Share result</strong> in Time guess, Off Duty creates an image from your guess and the estimated or sample time. Android opens its share sheet so you can choose a destination or cancel. The image does not include the underlying app's screen.</p>
+    <p>Off Duty gives temporary read access to the image. New requests expire after 15 minutes. Off Duty schedules the cached copy for deletion and checks for expired copies at startup. A recipient may keep its own copy under its own privacy policy.</p>
+
+    <h2>How to turn off access or delete data</h2>
+    <p>To revoke screen access, open Android Settings, select <strong>Accessibility</strong>, find <strong>Off Duty</strong> and turn the service off. Pausing protection inside Off Duty leaves the Android permission in place.</p>
+    <p>To erase counts, open <strong>Plan → Usage report → Clear report</strong>. To delete all local settings, reports and cached images, clear Off Duty's storage in Android Settings or uninstall the app. This does not delete copies you already sent elsewhere.</p>
+
+    <h2 class="contact">Contact the developer</h2>
+    <p>For privacy questions about Off Duty, contact 서주환 at <a href="mailto:seojh3179@gmail.com">seojh3179@gmail.com</a>. Please leave private screenshots and account details out of your message.</p>
+  </main>
+</body>
+</html>
